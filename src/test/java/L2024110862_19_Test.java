@@ -25,7 +25,7 @@ public class L2024110862_19_Test {
     @Test
     public void testLiveCellZeroNeighborDies() {
         int[][] board = {{0,0,0},{0,1,0},{0,0,0}};
-        int[][] expected = {{0,0,0},{0,1,0},{0,0,0}};
+        int[][] expected = {{0,0,0},{0,0,0},{0,0,0}};
         new Solution().gameOfLife(board);
         assertBoardEquals(expected, board);
     }
